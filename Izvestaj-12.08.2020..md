@@ -1,3 +1,3 @@
 Implementirana je interaktivnost i funkcionalnost programa i iscrtani su svi objekti. U narednom periodu ce biti dodate teksture, boje, materijali itd.
 
-![](https://gyazo.com/c297246f915324525c458357fe95f6ec)
+![screenshot](https://gyazo.com/c297246f915324525c458357fe95f6ec)
